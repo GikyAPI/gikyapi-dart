@@ -1,0 +1,9 @@
+name: gikyapi
+description: Official zero-dependency Dart & Flutter SDK for Giky API (gikyapi.com) — unified image, video, and music generation API across 54 live AI models.
+version: 1.0.0
+homepage: https://gikyapi.com/
+repository: https://github.com/GikyAPI/gikyapi-dart
+documentation: https://gikyapi.com/docs/client-libraries/
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
